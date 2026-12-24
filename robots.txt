@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://grigoriykaplu.github.io/swap-fees-tracker-900/sitemap.xml
